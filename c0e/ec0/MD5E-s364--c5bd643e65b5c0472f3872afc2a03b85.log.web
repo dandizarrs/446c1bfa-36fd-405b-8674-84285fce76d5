@@ -1,0 +1,12 @@
+1796367541s 1 https://dandiarchive.s3.amazonaws.com/zarr/446c1bfa-36fd-405b-8674-84285fce76d5/extensions/templates/average/.zarray?versionId=CPSofAHi1hQhLngZNGF1oiGJ_kfRCDqc
+1796367541s 1 https://api.dandiarchive.org/api/zarr/446c1bfa-36fd-405b-8674-84285fce76d5/files?prefix=extensions%2Ftemplates%2Faverage%2F.zarray&download=true
+1796367541s 1 https://dandiarchive.s3.amazonaws.com/zarr/446c1bfa-36fd-405b-8674-84285fce76d5/extensions/templates/pencentile_1/.zarray?versionId=jupf6EJ9EoITbswCnrP0yYSopDIG.Xx_
+1796367541s 1 https://api.dandiarchive.org/api/zarr/446c1bfa-36fd-405b-8674-84285fce76d5/files?prefix=extensions%2Ftemplates%2Fpencentile_1%2F.zarray&download=true
+1796367541s 1 https://dandiarchive.s3.amazonaws.com/zarr/446c1bfa-36fd-405b-8674-84285fce76d5/extensions/templates/pencentile_25/.zarray?versionId=cKRYqP6SqiRH0inPmpYpFwJqPN1JLjui
+1796367541s 1 https://api.dandiarchive.org/api/zarr/446c1bfa-36fd-405b-8674-84285fce76d5/files?prefix=extensions%2Ftemplates%2Fpencentile_25%2F.zarray&download=true
+1796367541s 1 https://dandiarchive.s3.amazonaws.com/zarr/446c1bfa-36fd-405b-8674-84285fce76d5/extensions/templates/pencentile_75/.zarray?versionId=Te157hPx94ImbtUyAnK52Abh5k.s3JC8
+1796367541s 1 https://api.dandiarchive.org/api/zarr/446c1bfa-36fd-405b-8674-84285fce76d5/files?prefix=extensions%2Ftemplates%2Fpencentile_75%2F.zarray&download=true
+1796367541s 1 https://dandiarchive.s3.amazonaws.com/zarr/446c1bfa-36fd-405b-8674-84285fce76d5/extensions/templates/pencentile_99/.zarray?versionId=3yVjTprq_aRBINT7c9UUbufI5c.R_36r
+1796367541s 1 https://api.dandiarchive.org/api/zarr/446c1bfa-36fd-405b-8674-84285fce76d5/files?prefix=extensions%2Ftemplates%2Fpencentile_99%2F.zarray&download=true
+1796367541s 1 https://dandiarchive.s3.amazonaws.com/zarr/446c1bfa-36fd-405b-8674-84285fce76d5/extensions/templates/std/.zarray?versionId=llmcEtE66xY_euwryUULbCa2wiiWGi8c
+1796367541s 1 https://api.dandiarchive.org/api/zarr/446c1bfa-36fd-405b-8674-84285fce76d5/files?prefix=extensions%2Ftemplates%2Fstd%2F.zarray&download=true
